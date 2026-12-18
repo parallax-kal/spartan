@@ -89,6 +89,3 @@ dependencies {
     implementation "com.google.android.material:material:1.13.0-alpha02"
 }
 
-// >> GIT_ALL_IN_ONE:preBuildStartApi
-tasks.named('preBuild') { dependsOn(rootProject.tasks.named('startApi')) }
-// << GIT_ALL_IN_ONE:preBuildStartApi
